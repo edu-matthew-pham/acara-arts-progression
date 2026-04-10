@@ -1,0 +1,372 @@
+{
+  "description": "Music capability progression map \u2014 Foundation to Years 9-10. Four sub-strands following ACARA headings.",
+  "subject": "Music",
+  "curriculum": "ACARA v9",
+  "levels": {
+    "F": {
+      "label": "Foundation",
+      "standards": [
+        {
+          "code": "AC9AMUFE01",
+          "title": "Arts importance for communities",
+          "description": "explore how and why the arts are important for people and communities",
+          "capability_goal": "Students explore how and why the arts are important for people and communities.",
+          "sub_strand": "exploring",
+          "level_key": "F"
+        },
+        {
+          "code": "AC9AMUFD01",
+          "title": "Discover possibilities and develop ideas",
+          "description": "use play, imagination, arts knowledge, processes and/or skills to discover possibilities and develop ideas",
+          "capability_goal": "Students use play, imagination and arts knowledge to discover possibilities and develop ideas.",
+          "sub_strand": "developing",
+          "level_key": "F"
+        },
+        {
+          "code": "AC9AMUFC01",
+          "title": "Create works that communicate ideas",
+          "description": "create arts works that communicate ideas",
+          "capability_goal": "Students create arts works that communicate ideas.",
+          "sub_strand": "creating",
+          "level_key": "F"
+        },
+        {
+          "code": "AC9AMUFP01",
+          "title": "Share arts works with audiences",
+          "description": "share their arts works with audiences",
+          "capability_goal": "Students share their arts works with audiences.",
+          "sub_strand": "presenting",
+          "level_key": "F"
+        }
+      ]
+    },
+    "1-2": {
+      "label": "Years 1-2",
+      "standards": [
+        {
+          "code": "AC9AMU2E01",
+          "title": "Music across cultures and contexts",
+          "description": "explore where, why and how people across cultures, communities and/or other contexts experience music",
+          "capability_goal": "Students explore where, why and how people across cultures and communities experience music.",
+          "sub_strand": "exploring",
+          "level_key": "1-2"
+        },
+        {
+          "code": "AC9AMU2E02",
+          "title": "First Nations music",
+          "description": "explore examples of music composed and/or performed by First Nations Australians",
+          "capability_goal": "Students explore examples of music composed and performed by First Nations Australians.",
+          "sub_strand": "exploring",
+          "level_key": "1-2"
+        },
+        {
+          "code": "AC9AMU2D01",
+          "title": "Listening, singing and playing",
+          "description": "develop listening skills and skills for singing and playing instruments",
+          "capability_goal": "Students develop listening skills and skills for singing and playing instruments.",
+          "sub_strand": "developing",
+          "level_key": "1-2"
+        },
+        {
+          "code": "AC9AMU2C01",
+          "title": "Select and combine musical elements",
+          "description": "select and combine elements of music when composing and practising music for performance",
+          "capability_goal": "Students select and combine elements of music when composing and practising for performance.",
+          "sub_strand": "creating",
+          "level_key": "1-2"
+        },
+        {
+          "code": "AC9AMU2P01",
+          "title": "Sing and play in informal settings",
+          "description": "sing and play music in informal settings",
+          "capability_goal": "Students sing and play music in informal settings.",
+          "sub_strand": "presenting",
+          "level_key": "1-2"
+        }
+      ]
+    },
+    "3-4": {
+      "label": "Years 3-4",
+      "standards": [
+        {
+          "code": "AC9AMU4E01",
+          "title": "Music across cultures, times and places",
+          "description": "explore where, why and how music is composed and/or performed across cultures, times, places and/or other contexts",
+          "capability_goal": "Students explore how music is composed and performed across cultures, times and places.",
+          "sub_strand": "exploring",
+          "level_key": "3-4"
+        },
+        {
+          "code": "AC9AMU4E02",
+          "title": "First Nations music and Country/Place",
+          "description": "explore how First Nations Australians use music to communicate their connection to and responsibility for Country/Place",
+          "capability_goal": "Students explore how First Nations Australians use music to communicate connection to Country/Place.",
+          "sub_strand": "exploring",
+          "level_key": "3-4"
+        },
+        {
+          "code": "AC9AMU4D01",
+          "title": "Listening and manipulating elements",
+          "description": "develop listening skills and skills for manipulating elements of music when singing and playing instruments",
+          "capability_goal": "Students develop listening skills and skills for manipulating elements of music when singing and playing.",
+          "sub_strand": "developing",
+          "level_key": "3-4"
+        },
+        {
+          "code": "AC9AMU4C01",
+          "title": "Manipulate elements to communicate",
+          "description": "manipulate elements of music to communicate ideas, perspectives and/or meaning when composing and practising for performance",
+          "capability_goal": "Students manipulate elements of music to communicate ideas and meaning when composing and practising.",
+          "sub_strand": "creating",
+          "level_key": "3-4"
+        },
+        {
+          "code": "AC9AMU4P01",
+          "title": "Sing and play learnt and composed music",
+          "description": "sing and play music they have learnt and/or composed in informal settings",
+          "capability_goal": "Students sing and play learnt and composed music in informal settings.",
+          "sub_strand": "presenting",
+          "level_key": "3-4"
+        }
+      ]
+    },
+    "5-6": {
+      "label": "Years 5-6",
+      "standards": [
+        {
+          "code": "AC9AMU6E01",
+          "title": "Elements combined across contexts",
+          "description": "explore ways that the elements of music are combined in music across cultures, times, places and/or other contexts",
+          "capability_goal": "Students explore how elements of music are combined across cultures, times and places.",
+          "sub_strand": "exploring",
+          "level_key": "5-6"
+        },
+        {
+          "code": "AC9AMU6E02",
+          "title": "First Nations music and culture",
+          "description": "explore ways First Nations Australians use music to continue and revitalise culture",
+          "capability_goal": "Students explore how First Nations Australians use music to continue and revitalise culture.",
+          "sub_strand": "exploring",
+          "level_key": "5-6"
+        },
+        {
+          "code": "AC9AMU6D01",
+          "title": "Listening and expressive skills",
+          "description": "develop listening/aural skills and skills for manipulating elements of music to achieve expressive effects when composing, singing and playing instruments",
+          "capability_goal": "Students develop listening and aural skills for manipulating musical elements to achieve expressive effects.",
+          "sub_strand": "developing",
+          "level_key": "5-6"
+        },
+        {
+          "code": "AC9AMU6C01",
+          "title": "Compose with devices and notation",
+          "description": "manipulate elements of music and use compositional devices to communicate ideas, perspectives and/or meaning when composing and practising music for performance, and notate, document and/or record the music they compose",
+          "capability_goal": "Students manipulate elements and use compositional devices when composing, and notate or record their music.",
+          "sub_strand": "creating",
+          "level_key": "5-6"
+        },
+        {
+          "code": "AC9AMU6P01",
+          "title": "Perform in informal and formal settings",
+          "description": "perform music in a range of forms they have learnt and/or composed in informal and/or formal settings",
+          "capability_goal": "Students perform learnt and composed music in informal and formal settings.",
+          "sub_strand": "presenting",
+          "level_key": "5-6"
+        }
+      ]
+    },
+    "7-8": {
+      "label": "Years 7-8",
+      "standards": [
+        {
+          "code": "AC9AMU8E01",
+          "title": "Investigate composers and elements",
+          "description": "investigate the ways that composers and/or performers use the elements of music and/or compositional devices in music composed across cultures, times, places and/or other contexts",
+          "capability_goal": "Students investigate how composers and performers use elements and devices across cultures, times and places.",
+          "sub_strand": "exploring",
+          "level_key": "7-8"
+        },
+        {
+          "code": "AC9AMU8E02",
+          "title": "Diversity of First Nations music",
+          "description": "investigate the diversity of music composed and/or performed by First Nations Australians, considering culturally responsive approaches to Indigenous Cultural and Intellectual Property rights",
+          "capability_goal": "Students investigate the diversity of First Nations music considering culturally responsive approaches and ICIP rights.",
+          "sub_strand": "exploring",
+          "level_key": "7-8"
+        },
+        {
+          "code": "AC9AMU8D01",
+          "title": "Aural and instrumental skills",
+          "description": "develop and practise listening/aural skills and vocal and/or instrumental skills/techniques for manipulating elements of music to achieve expressive effects",
+          "capability_goal": "Students develop aural and vocal/instrumental skills for manipulating musical elements to achieve expressive effects.",
+          "sub_strand": "developing",
+          "level_key": "7-8"
+        },
+        {
+          "code": "AC9AMU8D02",
+          "title": "Reflect to inform composition",
+          "description": "reflect on their own and others' music to inform choices they make as composers and performers about how they will manipulate elements of music and/or compositional devices",
+          "capability_goal": "Students reflect on own and others' music to inform compositional and performance choices.",
+          "sub_strand": "developing",
+          "level_key": "7-8"
+        },
+        {
+          "code": "AC9AMU8C01",
+          "title": "Interpret with vocal/instrumental skills",
+          "description": "interpret music in a variety of forms and/or styles, manipulating elements of music and employing relevant vocal/instrumental techniques",
+          "capability_goal": "Students interpret music in varied forms and styles using relevant vocal and instrumental techniques.",
+          "sub_strand": "creating",
+          "level_key": "7-8"
+        },
+        {
+          "code": "AC9AMU8C02",
+          "title": "Compose and notate music",
+          "description": "compose using the elements of music and compositional devices to communicate ideas, perspectives and/or meaning, and notate, document and/or record the music",
+          "capability_goal": "Students compose using elements and devices to communicate ideas and meaning, and notate or record the music.",
+          "sub_strand": "creating",
+          "level_key": "7-8"
+        },
+        {
+          "code": "AC9AMU8P01",
+          "title": "Perform with instrumental skills",
+          "description": "perform music using relevant vocal and/or instrumental techniques and performance skills",
+          "capability_goal": "Students perform music using relevant vocal and instrumental techniques and performance skills.",
+          "sub_strand": "presenting",
+          "level_key": "7-8"
+        }
+      ]
+    },
+    "9-10": {
+      "label": "Years 9-10",
+      "standards": [
+        {
+          "code": "AC9AMU10E01",
+          "title": "Investigate composers across contexts",
+          "description": "investigate composers' and/or performers' use of elements of music, compositional devices and/or vocal/instrumental techniques in music from a range of cultures, times, places and/or other contexts",
+          "capability_goal": "Students investigate how composers and performers use elements, devices and techniques across cultures, times and places.",
+          "sub_strand": "exploring",
+          "level_key": "9-10"
+        },
+        {
+          "code": "AC9AMU10E02",
+          "title": "First Nations music and identity",
+          "description": "investigate the ways that First Nations Australian performers and/or composers celebrate and challenge multiple perspectives of Australian identity through music",
+          "capability_goal": "Students investigate how First Nations performers and composers celebrate and challenge perspectives of Australian identity.",
+          "sub_strand": "exploring",
+          "level_key": "9-10"
+        },
+        {
+          "code": "AC9AMU10D01",
+          "title": "Refine aural and style-specific skills",
+          "description": "develop, practise and refine the use of listening/aural skills and style-specific vocal instrumental skills/techniques to interpret music and communicate expressive effects",
+          "capability_goal": "Students develop, practise and refine aural and style-specific skills to interpret music and communicate expressive effects.",
+          "sub_strand": "developing",
+          "level_key": "9-10"
+        },
+        {
+          "code": "AC9AMU10D02",
+          "title": "Reflect to refine interpretation",
+          "description": "reflect on their own and others' music to inform choices they make as composers and performers about how they will interpret and/or manipulate elements of music and/or compositional devices",
+          "capability_goal": "Students reflect on own and others' music to refine interpretation and compositional choices.",
+          "sub_strand": "developing",
+          "level_key": "9-10"
+        },
+        {
+          "code": "AC9AMU10C01",
+          "title": "Interpret with style-specific techniques",
+          "description": "interpret music in a variety of forms and styles, manipulating the elements of music and/or compositional devices, and using style-specific vocal/instrumental techniques to communicate ideas, perspectives and/or meaning",
+          "capability_goal": "Students interpret music in varied forms and styles using style-specific techniques to communicate ideas and meaning.",
+          "sub_strand": "creating",
+          "level_key": "9-10"
+        },
+        {
+          "code": "AC9AMU10C02",
+          "title": "Compose in chosen styles with notation",
+          "description": "compose music, manipulating and combining elements of music and compositional devices relevant to chosen styles and/or forms to communicate ideas, perspectives and/or meaning and notate, document and/or record the music",
+          "capability_goal": "Students compose music manipulating elements and devices in chosen styles and notate or record the work.",
+          "sub_strand": "creating",
+          "level_key": "9-10"
+        },
+        {
+          "code": "AC9AMU10P01",
+          "title": "Rehearse and present performances",
+          "description": "rehearse and present planned performances of music they have learnt and/or composed, using relevant vocal/instrumental techniques and performance skills",
+          "capability_goal": "Students rehearse and present planned performances using relevant vocal and instrumental techniques and performance skills.",
+          "sub_strand": "presenting",
+          "level_key": "9-10"
+        }
+      ]
+    }
+  },
+  "capability_threads": {
+    "description": "Music capability sequences F to Y9-10 following ACARA sub-strand headings.",
+    "strands": {
+      "music": {
+        "label": "Music",
+        "sub_strands": {
+          "exploring": {
+            "label": "Exploring and responding",
+            "short_label": "Exploring",
+            "color": "#5B3FA0",
+            "sequence": [
+              "AC9AMUFE01",
+              "AC9AMU2E01",
+              "AC9AMU2E02",
+              "AC9AMU4E01",
+              "AC9AMU4E02",
+              "AC9AMU6E01",
+              "AC9AMU6E02",
+              "AC9AMU8E01",
+              "AC9AMU8E02",
+              "AC9AMU10E01",
+              "AC9AMU10E02"
+            ]
+          },
+          "developing": {
+            "label": "Developing practices and skills",
+            "short_label": "Developing",
+            "color": "#1E7A6A",
+            "sequence": [
+              "AC9AMUFD01",
+              "AC9AMU2D01",
+              "AC9AMU4D01",
+              "AC9AMU6D01",
+              "AC9AMU8D01",
+              "AC9AMU8D02",
+              "AC9AMU10D01",
+              "AC9AMU10D02"
+            ]
+          },
+          "creating": {
+            "label": "Creating and making",
+            "short_label": "Creating",
+            "color": "#B06010",
+            "sequence": [
+              "AC9AMUFC01",
+              "AC9AMU2C01",
+              "AC9AMU4C01",
+              "AC9AMU6C01",
+              "AC9AMU8C01",
+              "AC9AMU8C02",
+              "AC9AMU10C01",
+              "AC9AMU10C02"
+            ]
+          },
+          "presenting": {
+            "label": "Presenting and performing",
+            "short_label": "Presenting",
+            "color": "#C2185B",
+            "sequence": [
+              "AC9AMUFP01",
+              "AC9AMU2P01",
+              "AC9AMU4P01",
+              "AC9AMU6P01",
+              "AC9AMU8P01",
+              "AC9AMU10P01"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

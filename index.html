@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Arts Progression Map</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: system-ui, sans-serif; background: #f8f8f6; color: #2c2c2a; }
+  .header { padding: 20px 24px 0; }
+  h1 { font-size: 18px; font-weight: 500; }
+  .subtitle { font-size: 13px; color: #888; margin-top: 4px; }
+  .tabs { display: flex; gap: 4px; padding: 16px 24px 0; border-bottom: 1px solid #e0e0de; flex-wrap: wrap; }
+  .tab {
+    font-size: 13px; padding: 7px 18px; border-radius: 8px 8px 0 0;
+    border: 1px solid transparent; border-bottom: none;
+    background: transparent; color: #888; cursor: pointer; transition: all .15s;
+    margin-bottom: -1px;
+  }
+  .tab.active { background: #f8f8f6; border-color: #e0e0de; color: #2c2c2a; font-weight: 500; }
+  .controls { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; padding: 14px 24px 12px; }
+  .strand-btn {
+    font-size: 12px; padding: 5px 14px; border-radius: 20px;
+    border: 1px solid #ccc; background: #fff;
+    color: #555; cursor: pointer; transition: all .15s;
+  }
+  .panel { display: none; }
+  .panel.active { display: block; }
+  svg { display: block; }
+  #tooltip {
+    position: fixed; pointer-events: none; opacity: 0; transition: opacity .15s;
+    background: #fff; border: 1px solid #ddd; border-radius: 10px;
+    padding: 12px 14px; max-width: 300px; z-index: 999;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+  }
+  #tooltip.show { opacity: 1; }
+  #tt-code  { font-size: 11px; margin-bottom: 3px; font-weight: 600; }
+  #tt-title { font-size: 13px; font-weight: 600; color: #222; margin-bottom: 6px; }
+  #tt-goal  { font-size: 12px; color: #555; line-height: 1.55; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>The Arts Progression Map</h1>
+  <p class="subtitle">ACARA v9 — Foundation to Years 9-10</p>
+</div>
+
+<div class="tabs">
+  <button class="tab active" id="tab-dance"      onclick="switchTab('dance')">Dance</button>
+  <button class="tab"        id="tab-drama"      onclick="switchTab('drama')">Drama</button>
+  <button class="tab"        id="tab-media-arts" onclick="switchTab('media-arts')">Media Arts</button>
+  <button class="tab"        id="tab-music"      onclick="switchTab('music')">Music</button>
+  <button class="tab"        id="tab-visual-arts" onclick="switchTab('visual-arts')">Visual Arts</button>
+</div>
+
+<div class="panel active" id="panel-dance">
+  <div class="controls" id="strand-controls-dance"></div>
+  <div style="overflow-x:auto; padding: 0 24px 32px;"><svg id="tree-svg-dance"></svg></div>
+</div>
+<div class="panel" id="panel-drama">
+  <div class="controls" id="strand-controls-drama"></div>
+  <div style="overflow-x:auto; padding: 0 24px 32px;"><svg id="tree-svg-drama"></svg></div>
+</div>
+<div class="panel" id="panel-media-arts">
+  <div class="controls" id="strand-controls-media-arts"></div>
+  <div style="overflow-x:auto; padding: 0 24px 32px;"><svg id="tree-svg-media-arts"></svg></div>
+</div>
+<div class="panel" id="panel-music">
+  <div class="controls" id="strand-controls-music"></div>
+  <div style="overflow-x:auto; padding: 0 24px 32px;"><svg id="tree-svg-music"></svg></div>
+</div>
+<div class="panel" id="panel-visual-arts">
+  <div class="controls" id="strand-controls-visual-arts"></div>
+  <div style="overflow-x:auto; padding: 0 24px 32px;"><svg id="tree-svg-visual-arts"></svg></div>
+</div>
+
+<div id="tooltip">
+  <div id="tt-code"></div>
+  <div id="tt-title"></div>
+  <div id="tt-goal"></div>
+</div>
+
+<script>
+function switchTab(mode) {
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+  document.getElementById('tab-' + mode).classList.add('active');
+  document.getElementById('panel-' + mode).classList.add('active');
+}
+
+function initCapabilities(cfg) {
+  window.CAPABILITIES_CONFIG = cfg;
+  return new Promise(resolve => {
+    const s = document.createElement('script');
+    s.src = 'render-capabilities.js?' + cfg.svgId;
+    s.onload = resolve;
+    document.body.appendChild(s);
+  });
+}
+
+const ARTS_BAND_ORDER  = ["F","1-2","3-4","5-6","7-8","9-10"];
+const ARTS_BAND_LABELS = { "F":"F","1-2":"Y1-2","3-4":"Y3-4","5-6":"Y5-6","7-8":"Y7-8","9-10":"Y9-10" };
+
+const ARTS_STRAND_CONFIG = {
+  dance:       { color: "#8B1A1A", cssKey: "dan", label: "Dance"       },
+  drama:       { color: "#1A5A5A", cssKey: "dra", label: "Drama"       },
+  media_arts:  { color: "#2563A8", cssKey: "med", label: "Media Arts"  },
+  music:       { color: "#5A5A1A", cssKey: "mus", label: "Music"       },
+  visual_arts: { color: "#6B1A3A", cssKey: "vis", label: "Visual Arts" }
+};
+
+(async () => {
+
+  await initCapabilities({
+    dataUrl: './dance_capability_map.json',
+    bandOrder: ARTS_BAND_ORDER, bandLabels: ARTS_BAND_LABELS,
+    strandConfig: { dance: ARTS_STRAND_CONFIG.dance },
+    strandOrder: ["dance"],
+    goalField: "capability_goal",
+    svgId: "tree-svg-dance", controlsId: "strand-controls-dance"
+  });
+
+  await initCapabilities({
+    dataUrl: './drama_capability_map.json',
+    bandOrder: ARTS_BAND_ORDER, bandLabels: ARTS_BAND_LABELS,
+    strandConfig: { drama: ARTS_STRAND_CONFIG.drama },
+    strandOrder: ["drama"],
+    goalField: "capability_goal",
+    svgId: "tree-svg-drama", controlsId: "strand-controls-drama"
+  });
+
+  await initCapabilities({
+    dataUrl: './media_arts_capability_map.json',
+    bandOrder: ARTS_BAND_ORDER, bandLabels: ARTS_BAND_LABELS,
+    strandConfig: { media_arts: ARTS_STRAND_CONFIG.media_arts },
+    strandOrder: ["media_arts"],
+    goalField: "capability_goal",
+    svgId: "tree-svg-media-arts", controlsId: "strand-controls-media-arts"
+  });
+
+  await initCapabilities({
+    dataUrl: './music_capability_map.json',
+    bandOrder: ARTS_BAND_ORDER, bandLabels: ARTS_BAND_LABELS,
+    strandConfig: { music: ARTS_STRAND_CONFIG.music },
+    strandOrder: ["music"],
+    goalField: "capability_goal",
+    svgId: "tree-svg-music", controlsId: "strand-controls-music"
+  });
+
+  await initCapabilities({
+    dataUrl: './visual_arts_capability_map.json',
+    bandOrder: ARTS_BAND_ORDER, bandLabels: ARTS_BAND_LABELS,
+    strandConfig: { visual_arts: ARTS_STRAND_CONFIG.visual_arts },
+    strandOrder: ["visual_arts"],
+    goalField: "capability_goal",
+    svgId: "tree-svg-visual-arts", controlsId: "strand-controls-visual-arts"
+  });
+
+})();
+</script>
+
+</body>
+</html>

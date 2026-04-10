@@ -1,0 +1,372 @@
+{
+  "description": "Drama capability progression map \u2014 Foundation to Years 9-10. Four sub-strands following ACARA headings.",
+  "subject": "Drama",
+  "curriculum": "ACARA v9",
+  "levels": {
+    "F": {
+      "label": "Foundation",
+      "standards": [
+        {
+          "code": "AC9ADRFE01",
+          "title": "Arts importance for communities",
+          "description": "explore how and why the arts are important for people and communities",
+          "capability_goal": "Students explore how and why the arts are important for people and communities.",
+          "sub_strand": "exploring",
+          "level_key": "F"
+        },
+        {
+          "code": "AC9ADRFD01",
+          "title": "Discover possibilities and develop ideas",
+          "description": "use play, imagination, arts knowledge, processes and/or skills to discover possibilities and develop ideas",
+          "capability_goal": "Students use play, imagination and arts knowledge to discover possibilities and develop ideas.",
+          "sub_strand": "developing",
+          "level_key": "F"
+        },
+        {
+          "code": "AC9ADRFC01",
+          "title": "Create works that communicate ideas",
+          "description": "create arts works that communicate ideas",
+          "capability_goal": "Students create arts works that communicate ideas.",
+          "sub_strand": "creating",
+          "level_key": "F"
+        },
+        {
+          "code": "AC9ADRFP01",
+          "title": "Share arts works with audiences",
+          "description": "share their arts works with audiences",
+          "capability_goal": "Students share their arts works with audiences.",
+          "sub_strand": "presenting",
+          "level_key": "F"
+        }
+      ]
+    },
+    "1-2": {
+      "label": "Years 1-2",
+      "standards": [
+        {
+          "code": "AC9ADR2E01",
+          "title": "Drama across cultures and contexts",
+          "description": "explore where, why and how people across cultures, communities and/or other contexts experience drama",
+          "capability_goal": "Students explore where, why and how people across cultures and communities experience drama.",
+          "sub_strand": "exploring",
+          "level_key": "1-2"
+        },
+        {
+          "code": "AC9ADR2E02",
+          "title": "First Nations drama",
+          "description": "explore examples of drama created and/or performed by First Nations Australians",
+          "capability_goal": "Students explore examples of drama created and performed by First Nations Australians.",
+          "sub_strand": "exploring",
+          "level_key": "1-2"
+        },
+        {
+          "code": "AC9ADR2D01",
+          "title": "Elements of drama in play",
+          "description": "use the elements of drama and imagination in dramatic play and/or process drama",
+          "capability_goal": "Students use the elements of drama and imagination in dramatic play and process drama.",
+          "sub_strand": "developing",
+          "level_key": "1-2"
+        },
+        {
+          "code": "AC9ADR2C01",
+          "title": "Create fictional situations",
+          "description": "create and co-create fictional situations based on imagination and/or experience",
+          "capability_goal": "Students create and co-create fictional situations based on imagination and experience.",
+          "sub_strand": "creating",
+          "level_key": "1-2"
+        },
+        {
+          "code": "AC9ADR2P01",
+          "title": "Share drama in informal settings",
+          "description": "share their drama in informal settings",
+          "capability_goal": "Students share their drama in informal settings.",
+          "sub_strand": "presenting",
+          "level_key": "1-2"
+        }
+      ]
+    },
+    "3-4": {
+      "label": "Years 3-4",
+      "standards": [
+        {
+          "code": "AC9ADR4E01",
+          "title": "Drama across cultures, times and places",
+          "description": "explore where, why and how drama is created and/or performed across cultures, times, places and/or other contexts",
+          "capability_goal": "Students explore how drama is created and performed across cultures, times and places.",
+          "sub_strand": "exploring",
+          "level_key": "3-4"
+        },
+        {
+          "code": "AC9ADR4E02",
+          "title": "First Nations drama and Country/Place",
+          "description": "explore how First Nations Australians use drama to communicate their connection to, and responsibility for, Country/Place",
+          "capability_goal": "Students explore how First Nations Australians use drama to communicate connection to Country/Place.",
+          "sub_strand": "exploring",
+          "level_key": "3-4"
+        },
+        {
+          "code": "AC9ADR4D01",
+          "title": "Elements of drama in improvisation",
+          "description": "use the elements of drama to explore and develop ideas for dramatic action in improvisations and/or devised drama",
+          "capability_goal": "Students use elements of drama to explore and develop ideas in improvisations and devised drama.",
+          "sub_strand": "developing",
+          "level_key": "3-4"
+        },
+        {
+          "code": "AC9ADR4C01",
+          "title": "Improvise and devise drama",
+          "description": "improvise and/or devise and shape drama using the elements of drama to communicate ideas, perspectives and/or meaning",
+          "capability_goal": "Students improvise and devise drama using elements of drama to communicate ideas and meaning.",
+          "sub_strand": "creating",
+          "level_key": "3-4"
+        },
+        {
+          "code": "AC9ADR4P01",
+          "title": "Perform in informal settings",
+          "description": "perform improvised and/or devised drama in informal settings",
+          "capability_goal": "Students perform improvised and devised drama in informal settings.",
+          "sub_strand": "presenting",
+          "level_key": "3-4"
+        }
+      ]
+    },
+    "5-6": {
+      "label": "Years 5-6",
+      "standards": [
+        {
+          "code": "AC9ADR6E01",
+          "title": "Elements combine to communicate meaning",
+          "description": "explore ways that the elements of drama are combined to communicate ideas, perspectives and/or meaning in drama across cultures, times, places and/or other contexts",
+          "capability_goal": "Students explore how elements of drama combine to communicate ideas across cultures, times and places.",
+          "sub_strand": "exploring",
+          "level_key": "5-6"
+        },
+        {
+          "code": "AC9ADR6E02",
+          "title": "First Nations drama and culture",
+          "description": "explore the ways that First Nations Australians use drama to continue and revitalise cultures",
+          "capability_goal": "Students explore how First Nations Australians use drama to continue and revitalise cultures.",
+          "sub_strand": "exploring",
+          "level_key": "5-6"
+        },
+        {
+          "code": "AC9ADR6D01",
+          "title": "Combine elements to communicate",
+          "description": "explore ways to combine the elements of drama to communicate ideas, perspectives and/or meaning in improvisations, devised drama and/or scripted drama",
+          "capability_goal": "Students explore ways to combine elements of drama in improvisations, devised and scripted drama.",
+          "sub_strand": "developing",
+          "level_key": "5-6"
+        },
+        {
+          "code": "AC9ADR6C01",
+          "title": "Develop characters and dramatic action",
+          "description": "develop characters and situations, and shape and sustain dramatic action to communicate ideas, perspectives and/or meaning in improvised, devised and/or scripted forms",
+          "capability_goal": "Students develop characters and sustain dramatic action to communicate ideas in improvised, devised and scripted forms.",
+          "sub_strand": "creating",
+          "level_key": "5-6"
+        },
+        {
+          "code": "AC9ADR6P01",
+          "title": "Rehearse and perform in varied settings",
+          "description": "rehearse and perform improvised, devised and/or scripted drama in informal and/or formal settings",
+          "capability_goal": "Students rehearse and perform improvised, devised and scripted drama in informal and formal settings.",
+          "sub_strand": "presenting",
+          "level_key": "5-6"
+        }
+      ]
+    },
+    "7-8": {
+      "label": "Years 7-8",
+      "standards": [
+        {
+          "code": "AC9ADR8E01",
+          "title": "Investigate drama elements",
+          "description": "investigate ways the elements of drama and/or conventions are used to communicate ideas, perspectives and/or meaning in drama created and/or performed across cultures, times, places and/or other contexts",
+          "capability_goal": "Students investigate how elements and conventions communicate meaning in drama across cultures, times and places.",
+          "sub_strand": "exploring",
+          "level_key": "7-8"
+        },
+        {
+          "code": "AC9ADR8E02",
+          "title": "Diversity of First Nations drama",
+          "description": "investigate the diversity of drama created and/or performed by First Nations Australians, considering culturally responsive approaches to Indigenous Cultural and Intellectual Property rights",
+          "capability_goal": "Students investigate the diversity of First Nations Australian drama considering culturally responsive approaches and ICIP rights.",
+          "sub_strand": "exploring",
+          "level_key": "7-8"
+        },
+        {
+          "code": "AC9ADR8D01",
+          "title": "Performance skills for styles and forms",
+          "description": "develop performance skills relevant to selected drama styles and/or forms",
+          "capability_goal": "Students develop performance skills relevant to selected drama styles and forms.",
+          "sub_strand": "developing",
+          "level_key": "7-8"
+        },
+        {
+          "code": "AC9ADR8D02",
+          "title": "Reflect to inform dramatic choices",
+          "description": "reflect on their own and others' drama to inform choices when manipulating elements of drama and/or conventions to shape dramatic action",
+          "capability_goal": "Students reflect on own and others' drama to inform choices when manipulating elements and conventions.",
+          "sub_strand": "developing",
+          "level_key": "7-8"
+        },
+        {
+          "code": "AC9ADR8C01",
+          "title": "Improvise, devise and interpret drama",
+          "description": "improvise and devise drama and/or interpret scripted drama, manipulating elements of drama and applying conventions relevant to the style/form",
+          "capability_goal": "Students improvise, devise and interpret scripted drama, manipulating elements and applying relevant conventions.",
+          "sub_strand": "creating",
+          "level_key": "7-8"
+        },
+        {
+          "code": "AC9ADR8C02",
+          "title": "Evaluate and refine dramatic action",
+          "description": "evaluate and refine use of elements of drama and/or conventions to shape and sustain dramatic action and/or communicate ideas, perspectives and/or meaning",
+          "capability_goal": "Students evaluate and refine use of elements and conventions to shape dramatic action and communicate meaning.",
+          "sub_strand": "creating",
+          "level_key": "7-8"
+        },
+        {
+          "code": "AC9ADR8P01",
+          "title": "Rehearse and perform for audiences",
+          "description": "rehearse and perform improvised, devised and/or scripted drama to audiences, using performance skills and conventions relevant to style and/or form",
+          "capability_goal": "Students rehearse and perform drama for audiences using performance skills and relevant conventions.",
+          "sub_strand": "presenting",
+          "level_key": "7-8"
+        }
+      ]
+    },
+    "9-10": {
+      "label": "Years 9-10",
+      "standards": [
+        {
+          "code": "AC9ADR10E01",
+          "title": "Investigate drama to challenge meaning",
+          "description": "investigate use of elements of drama, performance skills and/or conventions to communicate and/or challenge ideas, perspectives and/or meaning in drama across cultures, times, places and/or other contexts",
+          "capability_goal": "Students investigate how drama uses elements, skills and conventions to communicate and challenge ideas across contexts.",
+          "sub_strand": "exploring",
+          "level_key": "9-10"
+        },
+        {
+          "code": "AC9ADR10E02",
+          "title": "First Nations drama and identity",
+          "description": "investigate the ways that drama created and/or performed by First Nations Australians celebrates and challenges multiple perspectives of Australian identity",
+          "capability_goal": "Students investigate how First Nations drama celebrates and challenges perspectives of Australian identity.",
+          "sub_strand": "exploring",
+          "level_key": "9-10"
+        },
+        {
+          "code": "AC9ADR10D01",
+          "title": "Performance skills for characters",
+          "description": "develop performance skills and/or techniques to manipulate elements of drama and/or use conventions to communicate the physical and psychological aspects of roles and characters consistent with intentions",
+          "capability_goal": "Students develop performance skills to communicate physical and psychological aspects of roles and characters.",
+          "sub_strand": "developing",
+          "level_key": "9-10"
+        },
+        {
+          "code": "AC9ADR10D02",
+          "title": "Reflect to refine dramatic practice",
+          "description": "reflect on their own and others' drama or practices to refine and inform their use of elements of drama, conventions and/or approaches to shape and sustain dramatic action",
+          "capability_goal": "Students reflect on own and others' drama to refine use of elements, conventions and approaches.",
+          "sub_strand": "developing",
+          "level_key": "9-10"
+        },
+        {
+          "code": "AC9ADR10C01",
+          "title": "Improvise, devise and interpret",
+          "description": "improvise and devise drama, and interpret scripted drama, using elements of drama and conventions to shape and manipulate dramatic action and convey intended ideas, perspectives and/or meaning",
+          "capability_goal": "Students improvise, devise and interpret drama using elements and conventions to convey intended ideas and meaning.",
+          "sub_strand": "creating",
+          "level_key": "9-10"
+        },
+        {
+          "code": "AC9ADR10C02",
+          "title": "Rehearse and refine aesthetic choices",
+          "description": "rehearse and refine drama making deliberate aesthetic choices to unify dramatic meaning",
+          "capability_goal": "Students rehearse and refine drama making deliberate aesthetic choices to unify dramatic meaning.",
+          "sub_strand": "creating",
+          "level_key": "9-10"
+        },
+        {
+          "code": "AC9ADR10P01",
+          "title": "Perform to audiences with intention",
+          "description": "perform improvised, devised and/or scripted drama to audiences, using performance skills and conventions to shape the drama",
+          "capability_goal": "Students perform improvised, devised and scripted drama to audiences using performance skills and conventions.",
+          "sub_strand": "presenting",
+          "level_key": "9-10"
+        }
+      ]
+    }
+  },
+  "capability_threads": {
+    "description": "Drama capability sequences F to Y9-10 following ACARA sub-strand headings.",
+    "strands": {
+      "drama": {
+        "label": "Drama",
+        "sub_strands": {
+          "exploring": {
+            "label": "Exploring and responding",
+            "short_label": "Exploring",
+            "color": "#5B3FA0",
+            "sequence": [
+              "AC9ADRFE01",
+              "AC9ADR2E01",
+              "AC9ADR2E02",
+              "AC9ADR4E01",
+              "AC9ADR4E02",
+              "AC9ADR6E01",
+              "AC9ADR6E02",
+              "AC9ADR8E01",
+              "AC9ADR8E02",
+              "AC9ADR10E01",
+              "AC9ADR10E02"
+            ]
+          },
+          "developing": {
+            "label": "Developing practices and skills",
+            "short_label": "Developing",
+            "color": "#1E7A6A",
+            "sequence": [
+              "AC9ADRFD01",
+              "AC9ADR2D01",
+              "AC9ADR4D01",
+              "AC9ADR6D01",
+              "AC9ADR8D01",
+              "AC9ADR8D02",
+              "AC9ADR10D01",
+              "AC9ADR10D02"
+            ]
+          },
+          "creating": {
+            "label": "Creating and making",
+            "short_label": "Creating",
+            "color": "#B06010",
+            "sequence": [
+              "AC9ADRFC01",
+              "AC9ADR2C01",
+              "AC9ADR4C01",
+              "AC9ADR6C01",
+              "AC9ADR8C01",
+              "AC9ADR8C02",
+              "AC9ADR10C01",
+              "AC9ADR10C02"
+            ]
+          },
+          "presenting": {
+            "label": "Presenting and performing",
+            "short_label": "Presenting",
+            "color": "#C2185B",
+            "sequence": [
+              "AC9ADRFP01",
+              "AC9ADR2P01",
+              "AC9ADR4P01",
+              "AC9ADR6P01",
+              "AC9ADR8P01",
+              "AC9ADR10P01"
+            ]
+          }
+        }
+      }
+    }
+  }
+}
